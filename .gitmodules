@@ -170,3 +170,6 @@
 [submodule "modules/nginx-ssl-fingerprint"]
 	path = modules/nginx-ssl-fingerprint
 	url = https://github.com/hnakamur/nginx-ssl-fingerprint
+[submodule "modules/nginx-module-vts"]
+	path = modules/nginx-module-vts
+	url = https://github.com/vozlt/nginx-module-vts

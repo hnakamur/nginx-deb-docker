@@ -1,3 +1,9 @@
+nginx (1.31.10+openssl.3.5.10+mod.2-1hn1DebRelDistrib) UNRELEASED; urgency=medium
+
+  * Add nginx-module-vts (3b9235819e4a8bdadd30fbb70434b07d20c33248)
+
+ -- Hiroaki Nakamura <hnakamur@gmail.com>  Wed, 02 Dec 2026 11:30:51 +0900
+
 nginx (1.31.10+openssl.3.5.10+mod.1-1hn1DebRelDistrib) UNRELEASED; urgency=medium
 
   * OpenSSL 3.5.10
