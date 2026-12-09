@@ -99,7 +99,7 @@ cache validity time.
      { ngx_null_string, 0 }
  };
  
-@@ -5157,14 +5171,15 @@
+@@ -5158,14 +5172,15 @@
              return NGX_OK;
          }
  
@@ -117,7 +117,7 @@ cache validity time.
      }
  
  extensions:
-@@ -5345,6 +5360,7 @@
+@@ -5346,6 +5361,7 @@
              r->cache->valid_sec = ngx_time() + n;
              u->headers_in.no_cache = 0;
              u->headers_in.expired = 0;
@@ -125,7 +125,7 @@ cache validity time.
              return NGX_OK;
          }
      }
-@@ -5358,6 +5374,7 @@
+@@ -5359,6 +5375,7 @@
          r->cache->valid_sec = n;
          u->headers_in.no_cache = 0;
          u->headers_in.expired = 0;
@@ -133,7 +133,7 @@ cache validity time.
      }
      }
  #endif
-@@ -5648,6 +5665,61 @@
+@@ -5649,6 +5666,61 @@
  
  
  static ngx_int_t
@@ -195,7 +195,7 @@ cache validity time.
  ngx_http_upstream_copy_header_line(ngx_http_request_t *r, ngx_table_elt_t *h,
      ngx_uint_t offset)
  {
-@@ -6398,6 +6470,60 @@
+@@ -6399,6 +6471,60 @@
  
      return NGX_OK;
  }
