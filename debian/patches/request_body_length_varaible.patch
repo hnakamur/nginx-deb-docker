@@ -33,7 +33,7 @@ Subject: [PATCH] Add request_body_length variable
  
 --- a/src/http/ngx_http_variables.c
 +++ b/src/http/ngx_http_variables.c
-@@ -105,6 +105,8 @@
+@@ -107,6 +107,8 @@
      ngx_http_variable_value_t *v, uintptr_t data);
  static ngx_int_t ngx_http_variable_request_length(ngx_http_request_t *r,
      ngx_http_variable_value_t *v, uintptr_t data);
@@ -42,7 +42,7 @@ Subject: [PATCH] Add request_body_length variable
  static ngx_int_t ngx_http_variable_request_time(ngx_http_request_t *r,
      ngx_http_variable_value_t *v, uintptr_t data);
  static ngx_int_t ngx_http_variable_request_id(ngx_http_request_t *r,
-@@ -309,6 +311,9 @@
+@@ -311,6 +313,9 @@
      { ngx_string("request_length"), NULL, ngx_http_variable_request_length,
        0, NGX_HTTP_VAR_NOCACHEABLE, 0 },
  
@@ -52,7 +52,7 @@ Subject: [PATCH] Add request_body_length variable
      { ngx_string("request_time"), NULL, ngx_http_variable_request_time,
        0, NGX_HTTP_VAR_NOCACHEABLE, 0 },
  
-@@ -2259,6 +2264,28 @@
+@@ -2286,6 +2291,28 @@
      v->valid = 1;
      v->no_cacheable = 0;
      v->not_found = 0;

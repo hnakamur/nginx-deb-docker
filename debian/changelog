@@ -1,3 +1,9 @@
+nginx (1.30.9+mod.1-1hn1DebRelDistrib) UNRELEASED; urgency=medium
+
+  * 1.30.9
+
+ -- Hiroaki Nakamura <hnakamur@gmail.com>  Thu, 10 Dec 2026 08:01:55 +0900
+
 nginx (1.30.8+mod.1-1hn1DebRelDistrib) UNRELEASED; urgency=medium
 
   * 1.30.8
